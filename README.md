@@ -1,6 +1,9 @@
 # Sharp Nordhaus–Gaddum Bounds for Induced Matchings (Lean 4)
 
-Formal resolution and pure Lean 4.36.0 (`Init`-only) verification of **Open Question 4 (OP-4)** for the **induced (strong) matching number** $\beta_{\ast}(G)$ from Fenstermacher, Ganguly, Hedetniemi, and Laskar, *P-Matchings in Graphs: A Brief Survey with Some Open Problems* (`arXiv:1805.03334v1`, Example 3.1 & Section 6; Catalog ID `FORM-21120`).
+[![unsolved-science PR #4381](https://img.shields.io/badge/unsolved--science-PR%20%234381-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4381)
+[![Lean 4.36.0](https://img.shields.io/badge/Lean-v4.36.0%20(Init--only)-brightgreen)](#lean-4-axiom-audit)
+
+Formal resolution and pure Lean 4.36.0 (`Init`-only) verification of **Open Question 4 (OP-4)** for the **induced (strong) matching number** $\beta_{\ast}(G)$ from Fenstermacher, Ganguly, Hedetniemi, and Laskar, *P-Matchings in Graphs: A Brief Survey with Some Open Problems* (`arXiv:1805.03334v1`, Example 3.1 & Section 6; Catalog ID `FORM-21120`; submitted via [`Okidoki9903/unsolved-science#4381`](https://github.com/Okidoki9903/unsolved-science/pull/4381)).
 
 ## Main Results
 
