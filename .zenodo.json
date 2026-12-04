@@ -1,0 +1,26 @@
+{
+  "title": "Sharp Nordhaus-Gaddum Bounds for Induced Matchings: Resolution of OP-4 of arXiv:1805.03334 (FORM-21120) in Lean 4",
+  "upload_type": "software",
+  "description": "Formal resolution and pure Lean 4 (v4.36.0, Init-only) verification of Open Question 4 (OP-4) for the induced (strong) matching number beta_* from Fenstermacher, Ganguly, Hedetniemi, and Laskar, \"P-Matchings in Graphs: A Brief Survey with Some Open Problems\" (arXiv:1805.03334; Unsolved Science FORM-21120): sharp Nordhaus-Gaddum sum and product bounds.",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "induced matching",
+    "strong matching",
+    "Nordhaus-Gaddum",
+    "graph theory",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1805.03334",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}

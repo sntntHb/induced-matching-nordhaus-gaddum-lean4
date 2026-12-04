@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Sharp Nordhaus-Gaddum Bounds for Induced Matchings in Lean 4"
+authors:
+  - alias: sntntHb
+repository-code: "https://github.com/sntntHb/induced-matching-nordhaus-gaddum-lean4"
+license: MIT
+date-released: 2026-12-04
+keywords:
+  - induced matching
+  - strong matching
+  - Nordhaus-Gaddum
+  - graph theory
+  - Lean 4
+  - formal verification
+references:
+  - type: article
+    title: "P-Matchings in Graphs: A Brief Survey with Some Open Problems"
+    authors:
+      - family-names: Fenstermacher
+        given-names: Todd
+      - family-names: Ganguly
+        given-names: Shreya
+      - family-names: Hedetniemi
+        given-names: Stephen
+      - family-names: Laskar
+        given-names: Renu
+    year: 2018
+    identifiers:
+      - type: arxiv
+        value: "1805.03334"
