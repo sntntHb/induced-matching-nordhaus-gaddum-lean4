@@ -1,10 +1,16 @@
 # Sharp Nordhaus–Gaddum Bounds for Induced Matchings (Lean 4)
 
 [![Verify Lean 4](https://github.com/sntntHb/induced-matching-nordhaus-gaddum-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/induced-matching-nordhaus-gaddum-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24967392.svg)](https://doi.org/10.5281/zenodo.24967392)
 [![unsolved-science PR #4381](https://img.shields.io/badge/unsolved--science-PR%20%234381-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4381)
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-v4.36.0%20(Init--only)-brightgreen)](#lean-4-axiom-audit)
 
 Formal resolution and pure Lean 4.36.0 (`Init`-only) verification of **Open Question 4 (OP-4)** for the **induced (strong) matching number** $\beta_{\ast}(G)$ from Fenstermacher, Ganguly, Hedetniemi, and Laskar, *P-Matchings in Graphs: A Brief Survey with Some Open Problems* (`arXiv:1805.03334v1`, Example 3.1 & Section 6; Catalog ID `FORM-21120`; submitted via [`Okidoki9903/unsolved-science#4381`](https://github.com/Okidoki9903/unsolved-science/pull/4381)).
+
+## Zenodo Archive
+
+- **Version `v1.0.0` DOI:** [`10.5281/zenodo.24967392`](https://doi.org/10.5281/zenodo.24967392) ([Record 24967392](https://zenodo.org/records/24967392))
+- **Concept DOI (all versions):** [`10.5281/zenodo.24967391`](https://doi.org/10.5281/zenodo.24967391)
 
 ## Main Results
 
